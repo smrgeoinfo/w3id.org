@@ -1139,6 +1139,23 @@ RewriteRule ^xasDocument/?$                             /cdif/xasDocument/1.2/ [
 RewriteRule ^xasDocument/(schema|resolved|shacl|frame|guide)/?$ /cdif/xasDocument/1.2/$1 [R=302,L]
 
 # ============================================================
+# Normative CDIF JSON-LD context: /cdif/context/{version}
+#
+# The one statement of which IRI each shared prefix (schema, dcterms, dcat,
+# prov, cdi, cdif, ...) stands for. It lives in metadataBuildingBlocks at
+# context/cdif-context-{version}.jsonld, and Pages serves it there as
+# application/ld+json. Records are not required to reference it -- they keep an
+# inline @context, and the profile schemas pin each prefix to this table -- but
+# a record or tool that wants the table by reference can use this URI.
+#
+# The version is in the file name, so a later table is a new file and this
+# target never changes under the URI that names it; no tag pinning is needed
+# when the next version ships, unlike the release-repo rules above.
+# ============================================================
+RewriteRule ^context/2\.0/?$  %{ENV:BB_BASE}/context/cdif-context-2.0.jsonld [R=303,L]
+RewriteRule ^context/?$       /cdif/context/2.0 [R=302,L]
+
+# ============================================================
 # Base CDIF redirect: /cdif
 # ============================================================
 RewriteRule ^$ https://cdif.codata.org/ [R=302,L]

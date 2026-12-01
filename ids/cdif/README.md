@@ -40,6 +40,18 @@ components it builds on, each a separate `dcterms:conformsTo` entry. These resol
 `resolved`, `shacl` and `context`; `1.0` tracks that register's `main` branch until DDE adopts
 release tags.
 
+## JSON-LD context
+
+| URI | Resource |
+|-----|----------|
+| `https://w3id.org/cdif/context/2.0` | Normative CDIF JSON-LD context: the IRI bound to each shared prefix (303) |
+| `https://w3id.org/cdif/context` | Alias for the current version (302) |
+
+The file is `context/cdif-context-2.0.jsonld` in
+[metadataBuildingBlocks](https://github.com/Cross-Domain-Interoperability-Framework/metadataBuildingBlocks),
+served by its GitHub Pages site. Records keep an inline `@context` and are not required to
+reference it; the profile schemas pin each declared prefix to this table.
+
 ## Building block identifiers
 
 CDIF metadata building blocks have persistent identifiers under `https://w3id.org/cdif/bbr/metadata/`:
