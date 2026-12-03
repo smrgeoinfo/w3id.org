@@ -1,0 +1,120 @@
+Options +FollowSymLinks
+RewriteEngine on
+
+# https://w3id.org/geochem/metadata/profiles/<cid>
+#
+# ADA / geochemistry building-block PROFILE identifiers, as asserted by
+# dcterms:conformsTo in geochemBuildingBlocks (amds-ldeo/geochemBuildingBlocks).
+# 673 references across its sources, all of which 404 without these rules: the
+# geochem entry covers the bare root, and under 1.0/ the `analyticalmethod` and
+# `agent` namespaces only.
+#
+# Target is the ANNOTATED SCHEMA rather than the generated documentation page,
+# because dcterms:conformsTo is a machine assertion -- something dereferencing it
+# wants the schema. The doc page for any block is the same path under
+# build/generateddocs/markdown/.../index.md if a human landing page is preferred.
+#
+# GENERATED from the source tree: one rule per cid that exactly one block declares.
+# Regenerate when a profile is added, retired or re-identified.
+
+RewriteRule    ^profiles/adaAIVA$    "https://amds-ldeo.github.io/geochemBuildingBlocks/build/annotated/techniqueProfile/adaProfile/AIVA/profile-ada/schema.json"  [R=303,L,NE]
+RewriteRule    ^profiles/adaAMS$    "https://amds-ldeo.github.io/geochemBuildingBlocks/build/annotated/techniqueProfile/adaProfile/AMS/profile-ada/schema.json"  [R=303,L,NE]
+RewriteRule    ^profiles/adaARGT$    "https://amds-ldeo.github.io/geochemBuildingBlocks/build/annotated/techniqueProfile/adaProfile/ARGT/profile-ada/schema.json"  [R=303,L,NE]
+RewriteRule    ^profiles/adaCAPD$    "https://amds-ldeo.github.io/geochemBuildingBlocks/build/annotated/techniqueProfile/geochemProfile/CAPD/profile/schema.json"  [R=303,L,NE]
+RewriteRule    ^profiles/adaCPD$    "https://amds-ldeo.github.io/geochemBuildingBlocks/build/annotated/techniqueProfile/geochemProfile/CPD/profile/schema.json"  [R=303,L,NE]
+RewriteRule    ^profiles/adaDSC$    "https://amds-ldeo.github.io/geochemBuildingBlocks/build/annotated/techniqueProfile/adaProfile/DSC/profile-ada/schema.json"  [R=303,L,NE]
+RewriteRule    ^profiles/adaDSSM$    "https://amds-ldeo.github.io/geochemBuildingBlocks/build/annotated/techniqueProfile/geochemProfile/DSSM/profile/schema.json"  [R=303,L,NE]
+RewriteRule    ^profiles/adaEAIRMS$    "https://amds-ldeo.github.io/geochemBuildingBlocks/build/annotated/techniqueProfile/adaProfile/EAIRMS/profile-ada/schema.json"  [R=303,L,NE]
+RewriteRule    ^profiles/adaFINESSE$    "https://amds-ldeo.github.io/geochemBuildingBlocks/build/annotated/techniqueProfile/geochemProfile/FINESSE/profile/schema.json"  [R=303,L,NE]
+RewriteRule    ^profiles/adaFTICRMS$    "https://amds-ldeo.github.io/geochemBuildingBlocks/build/annotated/techniqueProfile/adaProfile/FTICRMS/profile-ada/schema.json"  [R=303,L,NE]
+RewriteRule    ^profiles/adaGCCIRMS$    "https://amds-ldeo.github.io/geochemBuildingBlocks/build/annotated/techniqueProfile/geochemProfile/GC-C-IRMS/profile/schema.json"  [R=303,L,NE]
+RewriteRule    ^profiles/adaGCMS$    "https://amds-ldeo.github.io/geochemBuildingBlocks/build/annotated/techniqueProfile/adaProfile/GCMS/profile-ada/schema.json"  [R=303,L,NE]
+RewriteRule    ^profiles/adaGPYC$    "https://amds-ldeo.github.io/geochemBuildingBlocks/build/annotated/techniqueProfile/adaProfile/GPYC/profile-ada/schema.json"  [R=303,L,NE]
+RewriteRule    ^profiles/adaIC$    "https://amds-ldeo.github.io/geochemBuildingBlocks/build/annotated/techniqueProfile/adaProfile/IC/profile-ada/schema.json"  [R=303,L,NE]
+RewriteRule    ^profiles/adaICMS$    "https://amds-ldeo.github.io/geochemBuildingBlocks/build/annotated/techniqueProfile/geochemProfile/IC-MS/profile/schema.json"  [R=303,L,NE]
+RewriteRule    ^profiles/adaICPMS$    "https://amds-ldeo.github.io/geochemBuildingBlocks/build/annotated/techniqueProfile/adaProfile/ICPMS/profile-ada/schema.json"  [R=303,L,NE]
+RewriteRule    ^profiles/adaICPOES$    "https://amds-ldeo.github.io/geochemBuildingBlocks/build/annotated/techniqueProfile/adaProfile/ICPOES/profile-ada/schema.json"  [R=303,L,NE]
+RewriteRule    ^profiles/adaL2MS$    "https://amds-ldeo.github.io/geochemBuildingBlocks/build/annotated/techniqueProfile/adaProfile/L2MS/profile-ada/schema.json"  [R=303,L,NE]
+RewriteRule    ^profiles/adaLAF$    "https://amds-ldeo.github.io/geochemBuildingBlocks/build/annotated/techniqueProfile/adaProfile/LAF/profile-ada/schema.json"  [R=303,L,NE]
+RewriteRule    ^profiles/adaLAMCICPMS$    "https://amds-ldeo.github.io/geochemBuildingBlocks/build/annotated/techniqueProfile/geochemProfile/LA-MC-ICPMS/profile/schema.json"  [R=303,L,NE]
+RewriteRule    ^profiles/adaLAMCICPMSUPb$    "https://amds-ldeo.github.io/geochemBuildingBlocks/build/annotated/techniqueProfile/geochemProfile/LA-MC-ICPMS-UPb/profile/schema.json"  [R=303,L,NE]
+RewriteRule    ^profiles/adaLAQICPMS$    "https://amds-ldeo.github.io/geochemBuildingBlocks/build/annotated/techniqueProfile/geochemProfile/LA-Q-ICPMS/profile/schema.json"  [R=303,L,NE]
+RewriteRule    ^profiles/adaLAQICPMSUPb$    "https://amds-ldeo.github.io/geochemBuildingBlocks/build/annotated/techniqueProfile/geochemProfile/LA-Q-ICPMS-UPb/profile/schema.json"  [R=303,L,NE]
+RewriteRule    ^profiles/adaLASFICPMS$    "https://amds-ldeo.github.io/geochemBuildingBlocks/build/annotated/techniqueProfile/geochemProfile/LA-SF-ICPMS/profile/schema.json"  [R=303,L,NE]
+RewriteRule    ^profiles/adaLASFICPMSUPb$    "https://amds-ldeo.github.io/geochemBuildingBlocks/build/annotated/techniqueProfile/geochemProfile/LA-SF-ICPMS-UPb/profile/schema.json"  [R=303,L,NE]
+RewriteRule    ^profiles/adaLCMS$    "https://amds-ldeo.github.io/geochemBuildingBlocks/build/annotated/techniqueProfile/adaProfile/LCMS/profile-ada/schema.json"  [R=303,L,NE]
+RewriteRule    ^profiles/adaLIT$    "https://amds-ldeo.github.io/geochemBuildingBlocks/build/annotated/techniqueProfile/adaProfile/LIT/profile-ada/schema.json"  [R=303,L,NE]
+RewriteRule    ^profiles/adaLabXCT$    "https://amds-ldeo.github.io/geochemBuildingBlocks/build/annotated/techniqueProfile/geochemProfile/XCT/profile/schema.json"  [R=303,L,NE]
+RewriteRule    ^profiles/adaNGNSMS$    "https://amds-ldeo.github.io/geochemBuildingBlocks/build/annotated/techniqueProfile/adaProfile/NGNSMS/profile-ada/schema.json"  [R=303,L,NE]
+RewriteRule    ^profiles/adaNIMI$    "https://amds-ldeo.github.io/geochemBuildingBlocks/build/annotated/techniqueProfile/geochemProfile/NI-MI/profile/schema.json"  [R=303,L,NE]
+RewriteRule    ^profiles/adaNanoIR$    "https://amds-ldeo.github.io/geochemBuildingBlocks/build/annotated/techniqueProfile/adaProfile/NanoIR/profile-ada/schema.json"  [R=303,L,NE]
+RewriteRule    ^profiles/adaNanoSIMS$    "https://amds-ldeo.github.io/geochemBuildingBlocks/build/annotated/techniqueProfile/adaProfile/NanoSIMS/profile-ada/schema.json"  [R=303,L,NE]
+RewriteRule    ^profiles/adaPCDAFM$    "https://amds-ldeo.github.io/geochemBuildingBlocks/build/annotated/techniqueProfile/geochemProfile/PCD-AFM/profile/schema.json"  [R=303,L,NE]
+RewriteRule    ^profiles/adaPSFD$    "https://amds-ldeo.github.io/geochemBuildingBlocks/build/annotated/techniqueProfile/adaProfile/PSFD/profile-ada/schema.json"  [R=303,L,NE]
+RewriteRule    ^profiles/adaProduct$    "https://amds-ldeo.github.io/geochemBuildingBlocks/build/annotated/BaseSchema/adaProduct/schema.json"  [R=303,L,NE]
+RewriteRule    ^profiles/adaQRISFull$    "https://amds-ldeo.github.io/geochemBuildingBlocks/build/annotated/techniqueProfile/geochemProfile/QRIS/profile-ada/schema.json"  [R=303,L,NE]
+RewriteRule    ^profiles/adaRAMANFull$    "https://amds-ldeo.github.io/geochemBuildingBlocks/build/annotated/techniqueProfile/geochemProfile/RAMAN/profile-ada/schema.json"  [R=303,L,NE]
+RewriteRule    ^profiles/adaRITOFNGMS$    "https://amds-ldeo.github.io/geochemBuildingBlocks/build/annotated/techniqueProfile/adaProfile/RITOFNGMS/profile-ada/schema.json"  [R=303,L,NE]
+RewriteRule    ^profiles/adaSEM$    "https://amds-ldeo.github.io/geochemBuildingBlocks/build/annotated/techniqueProfile/geochemProfile/SEM/profile-ada/schema.json"  [R=303,L,NE]
+RewriteRule    ^profiles/adaSEMCL$    "https://amds-ldeo.github.io/geochemBuildingBlocks/build/annotated/techniqueProfile/geochemProfile/SEM-CL/profile/schema.json"  [R=303,L,NE]
+RewriteRule    ^profiles/adaSEMComposition$    "https://amds-ldeo.github.io/geochemBuildingBlocks/build/annotated/techniqueProfile/geochemProfile/SEM-Composition/profile/schema.json"  [R=303,L,NE]
+RewriteRule    ^profiles/adaSEMFIBSEM$    "https://amds-ldeo.github.io/geochemBuildingBlocks/build/annotated/techniqueProfile/geochemProfile/SEM-FIBSEM/profile/schema.json"  [R=303,L,NE]
+RewriteRule    ^profiles/adaSEMFull$    "https://amds-ldeo.github.io/geochemBuildingBlocks/build/annotated/techniqueProfile/geochemProfile/SEM/profile/schema.json"  [R=303,L,NE]
+RewriteRule    ^profiles/adaSEMImaging$    "https://amds-ldeo.github.io/geochemBuildingBlocks/build/annotated/techniqueProfile/geochemProfile/SEM-Imaging/profile/schema.json"  [R=303,L,NE]
+RewriteRule    ^profiles/adaSIMS$    "https://amds-ldeo.github.io/geochemBuildingBlocks/build/annotated/techniqueProfile/adaProfile/SIMS/profile-ada/schema.json"  [R=303,L,NE]
+RewriteRule    ^profiles/adaSLS$    "https://amds-ldeo.github.io/geochemBuildingBlocks/build/annotated/techniqueProfile/adaProfile/SLS/profile-ada/schema.json"  [R=303,L,NE]
+RewriteRule    ^profiles/adaSTHMAFM$    "https://amds-ldeo.github.io/geochemBuildingBlocks/build/annotated/techniqueProfile/geochemProfile/STHM-AFM/profile/schema.json"  [R=303,L,NE]
+RewriteRule    ^profiles/adaSVRUEC$    "https://amds-ldeo.github.io/geochemBuildingBlocks/build/annotated/techniqueProfile/adaProfile/SVRUEC/profile-ada/schema.json"  [R=303,L,NE]
+RewriteRule    ^profiles/adaSXRF$    "https://amds-ldeo.github.io/geochemBuildingBlocks/build/annotated/techniqueProfile/geochemProfile/S-XRF/profile/schema.json"  [R=303,L,NE]
+RewriteRule    ^profiles/adaSolutionMCICPMS$    "https://amds-ldeo.github.io/geochemBuildingBlocks/build/annotated/techniqueProfile/geochemProfile/Solution-MC-ICPMS/profile/schema.json"  [R=303,L,NE]
+RewriteRule    ^profiles/adaSolutionQICPMS$    "https://amds-ldeo.github.io/geochemBuildingBlocks/build/annotated/techniqueProfile/geochemProfile/Solution-Q-ICPMS/profile/schema.json"  [R=303,L,NE]
+RewriteRule    ^profiles/adaSolutionSFICPMS$    "https://amds-ldeo.github.io/geochemBuildingBlocks/build/annotated/techniqueProfile/geochemProfile/Solution-SF-ICPMS/profile/schema.json"  [R=303,L,NE]
+RewriteRule    ^profiles/adaTDM$    "https://amds-ldeo.github.io/geochemBuildingBlocks/build/annotated/techniqueProfile/geochemProfile/TDM/profile/schema.json"  [R=303,L,NE]
+RewriteRule    ^profiles/adaTIMS$    "https://amds-ldeo.github.io/geochemBuildingBlocks/build/annotated/techniqueProfile/geochemProfile/TIMS/profile/schema.json"  [R=303,L,NE]
+RewriteRule    ^profiles/adaToFSIMS$    "https://amds-ldeo.github.io/geochemBuildingBlocks/build/annotated/techniqueProfile/adaProfile/ToFSIMS/profile-ada/schema.json"  [R=303,L,NE]
+RewriteRule    ^profiles/adaUVFM$    "https://amds-ldeo.github.io/geochemBuildingBlocks/build/annotated/techniqueProfile/adaProfile/UVFM/profile-ada/schema.json"  [R=303,L,NE]
+RewriteRule    ^profiles/adaVLM$    "https://amds-ldeo.github.io/geochemBuildingBlocks/build/annotated/techniqueProfile/adaProfile/VLM/profile-ada/schema.json"  [R=303,L,NE]
+RewriteRule    ^profiles/adaVNMIRFull$    "https://amds-ldeo.github.io/geochemBuildingBlocks/build/annotated/techniqueProfile/geochemProfile/VNMIR/profile-ada/schema.json"  [R=303,L,NE]
+RewriteRule    ^profiles/adaXANESFull$    "https://amds-ldeo.github.io/geochemBuildingBlocks/build/annotated/techniqueProfile/geochemProfile/XANES/profile-ada/schema.json"  [R=303,L,NE]
+RewriteRule    ^profiles/adaXCT$    "https://amds-ldeo.github.io/geochemBuildingBlocks/build/annotated/techniqueProfile/geochemProfile/XCT/profile-ada/schema.json"  [R=303,L,NE]
+RewriteRule    ^profiles/adaXRDFull$    "https://amds-ldeo.github.io/geochemBuildingBlocks/build/annotated/techniqueProfile/geochemProfile/XRD/profile-ada/schema.json"  [R=303,L,NE]
+RewriteRule    ^profiles/geochemProduct$    "https://amds-ldeo.github.io/geochemBuildingBlocks/build/annotated/BaseSchema/geochemProduct/schema.json"  [R=303,L,NE]
+
+# ---------------------------------------------------------------------------
+# AMBIGUOUS -- deliberately NOT enabled. Each of these cids is declared by TWO
+# blocks, a TAPP-based */profile and a legacy */profile-ada, so the URI names two
+# schemas and a rewrite rule cannot choose between them. Enabling either target
+# would resolve, silently and by the order of this file, a fork the repo has not
+# resolved. geochemBuildingBlocks' own guidance is that a TAPP profile must take a
+# DIFFERENT cid from its legacy partner; until it does, these stay 404 rather than
+# resolving to an arbitrary half.
+#
+#   adaEPMA
+#     https://amds-ldeo.github.io/geochemBuildingBlocks/build/annotated/techniqueProfile/geochemProfile/EPMA/profile/schema.json
+#     https://amds-ldeo.github.io/geochemBuildingBlocks/build/annotated/techniqueProfile/geochemProfile/EPMA/profile-ada/schema.json
+#
+#   adaQRIS
+#     https://amds-ldeo.github.io/geochemBuildingBlocks/build/annotated/techniqueProfile/adaProfile/QRIS/profile-ada/schema.json
+#     https://amds-ldeo.github.io/geochemBuildingBlocks/build/annotated/techniqueProfile/geochemProfile/QRIS/profile/schema.json
+#
+#   adaRAMAN
+#     https://amds-ldeo.github.io/geochemBuildingBlocks/build/annotated/techniqueProfile/adaProfile/RAMAN/profile-ada/schema.json
+#     https://amds-ldeo.github.io/geochemBuildingBlocks/build/annotated/techniqueProfile/geochemProfile/RAMAN/profile/schema.json
+#
+#   adaTEM
+#     https://amds-ldeo.github.io/geochemBuildingBlocks/build/annotated/techniqueProfile/geochemProfile/TEM/profile/schema.json
+#     https://amds-ldeo.github.io/geochemBuildingBlocks/build/annotated/techniqueProfile/geochemProfile/TEM/profile-ada/schema.json
+#
+#   adaVNMIR
+#     https://amds-ldeo.github.io/geochemBuildingBlocks/build/annotated/techniqueProfile/adaProfile/VNMIR/profile-ada/schema.json
+#     https://amds-ldeo.github.io/geochemBuildingBlocks/build/annotated/techniqueProfile/geochemProfile/VNMIR/profile/schema.json
+#
+#   adaXANES
+#     https://amds-ldeo.github.io/geochemBuildingBlocks/build/annotated/techniqueProfile/adaProfile/XANES/profile-ada/schema.json
+#     https://amds-ldeo.github.io/geochemBuildingBlocks/build/annotated/techniqueProfile/geochemProfile/XANES/profile/schema.json
+#
+#   adaXRD
+#     https://amds-ldeo.github.io/geochemBuildingBlocks/build/annotated/techniqueProfile/adaProfile/XRD/profile-ada/schema.json
+#     https://amds-ldeo.github.io/geochemBuildingBlocks/build/annotated/techniqueProfile/geochemProfile/XRD/profile/schema.json
+# ---------------------------------------------------------------------------
+
